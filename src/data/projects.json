@@ -2,7 +2,7 @@
   {
     "title": "Gongo App",
     "href": "https://www.gongoapp.com/",
-    "image": "../assets/gongo-logo.svg",
+    "image": "gongo",
     "alt": {
       "es": "Aplicación Gongo",
       "en": "Gongo app"
@@ -20,7 +20,7 @@
   {
     "title": "Wisel",
     "href": "https://app.wisel.es/",
-    "image": "../assets/wisel-logo.svg",
+    "image": "wisel",
     "alt": {
       "es": "Plataforma Wisel",
       "en": "Wisel platform"

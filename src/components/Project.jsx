@@ -1,5 +1,13 @@
+import gongoLogo from '../assets/gongo-logo.svg'
+import wiselLogo from '../assets/wisel-logo.svg'
+
+const projectImages = {
+  gongo: gongoLogo,
+  wisel: wiselLogo,
+}
+
 function Project({ title, href, image, alt, description, role, roleLabel, tech }) {
-  const imageUrl = image ? new URL(image, import.meta.url).href : null
+  const imageUrl = projectImages[image] ?? null
 
   return (
     <article className="project">
