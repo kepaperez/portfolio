@@ -8,7 +8,7 @@ const translations = {
     },
     hero: {
       subtitle: 'Desarrollador Full Stack',
-      tagline: 'Desarrollo integral de productos | Web, móvil, escritorio e IA',
+      tagline: 'Desarrollo de producto de principio a fin | Web, móvil, escritorio e IA',
       description:
         'Desarrollador de aplicaciones web y móviles, especializado en crear soluciones escalables, mantenibles y de alto rendimiento. Participo en todo el ciclo de desarrollo, desde el diseño de la arquitectura y la definición técnica hasta la implementación de productos listos para producción.',
       currentWork: 'Actualmente sigo desarrollando mis habilidades en',

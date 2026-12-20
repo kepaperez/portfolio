@@ -27,7 +27,7 @@ A responsive personal portfolio for Kepa Pérez, showcasing projects and full-st
 
 ### Prerequisites
 
-- Node.js 22 or later
+- Node.js 22.18 or later
 - npm
 
 ### Installation
@@ -79,9 +79,11 @@ The workflow is defined in [`.github/workflows/deploy.yml`](.github/workflows/de
 1. Checks out the repository.
 2. Uses Ubuntu and Node.js 22 with npm caching.
 3. Installs the exact dependency versions from `package-lock.json` with `npm ci`.
-4. Builds the production bundle with `npm run build`.
-5. Uploads the `dist/` directory as a GitHub Pages artifact.
-6. Deploys the artifact to the `github-pages` environment.
+4. Checks for dependency vulnerabilities with `npm audit`.
+5. Runs ESLint with `npm run lint`.
+6. Builds the production bundle with `npm run build`.
+7. Uploads the `dist/` directory as a GitHub Pages artifact.
+8. Deploys the artifact to the `github-pages` environment.
 
 The workflow grants only the permissions required for Pages deployment and prevents concurrent deployments. Vite is configured with `/portfolio/` as the base path and copies `index.html` to `404.html` during builds so SPA routes also work through GitHub Pages.
 
