@@ -4,7 +4,6 @@ import profileImg from './assets/profile.jpg'
 
 import Nav from './components/Nav'
 import Project from './components/Project'
-import Footer from './components/Footer'
 import projects from './data/projects.json'
 import translations from './data/translations'
 
@@ -80,8 +79,6 @@ function App() {
           ))}
         </section>
       </main>
-
-      <Footer id="contacto" />
     </div>
   )
 }

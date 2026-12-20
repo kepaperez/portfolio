@@ -3,7 +3,6 @@ const translations = {
     navigation: {
       home: 'Inicio',
       projects: 'Proyectos',
-      contact: 'Contacto',
       languageLabel: 'Switch language to English',
     },
     hero: {
@@ -25,7 +24,6 @@ const translations = {
     navigation: {
       home: 'Home',
       projects: 'Projects',
-      contact: 'Contact',
       languageLabel: 'Cambiar idioma a español',
     },
     hero: {

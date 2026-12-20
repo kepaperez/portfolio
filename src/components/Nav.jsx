@@ -12,7 +12,22 @@ function Nav({ language, content, onLanguageChange }) {
           <a href="#proyectos">{content.projects}</a>
         </li>
         <li>
-          <a href="#contacto">{content.contact}</a>
+          <a
+            href="https://github.com/kepaperez"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/kepa-perez/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
         </li>
         <li>
           <a

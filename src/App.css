@@ -90,8 +90,7 @@
 }
 
 #inicio,
-#proyectos,
-#contacto {
+#proyectos {
   scroll-margin-top: 2rem;
 }
 
@@ -151,22 +150,6 @@
   font-size: 0.9rem;
 }
 
-.social {
-  position: fixed;
-  bottom: 1rem;
-  right: 1rem;
-  display: flex;
-  gap: 1rem;
-}
-
-.social img {
-  width: 2rem;
-  transition: transform 0.2s ease, filter 0.25s ease;
-}
-
-.social a:hover img {
-  transform: translateY(-4px);
-}
 
 .custom_link {
   color: var(--color-link);
@@ -223,8 +206,4 @@
     font-size: 1rem;
   }
 
-  .social {
-    position: static;
-    margin-top: 3rem;
-  }
 }
