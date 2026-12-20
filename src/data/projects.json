@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Gongo App",
+    "href": "https://www.gongoapp.com/",
+    "image": "../assets/gongo-logo.svg",
+    "alt": {
+      "es": "Aplicación Gongo",
+      "en": "Gongo app"
+    },
+    "description": {
+      "es": "Plataforma móvil que permite enviar y recibir regalos en comercios locales mediante invitaciones digitales y códigos QR. La aplicación conecta usuarios y establecimientos ofreciendo una experiencia sencilla para regalar productos y experiencias reales.",
+      "en": "A mobile platform for sending and receiving gifts from local businesses through digital invitations and QR codes. It connects users with merchants, making it easy to give real products and experiences."
+    },
+    "role": {
+      "es": "Desarrollador principal. Responsable del diseño de la arquitectura, desarrollo de la aplicación móvil, backend, integración de pagos, publicación en tiendas y mantenimiento del producto.",
+      "en": "Lead developer responsible for architecture design, mobile app and backend development, payment integration, app store releases, and ongoing product maintenance."
+    },
+    "tech": ["React Native", "Firebase", "Django", "Stripe"]
+  },
+  {
+    "title": "Wisel",
+    "href": "https://app.wisel.es/",
+    "image": "../assets/wisel-logo.svg",
+    "alt": {
+      "es": "Plataforma Wisel",
+      "en": "Wisel platform"
+    },
+    "description": {
+      "es": "Plataforma SaaS impulsada por inteligencia artificial para la creación de cursos SCORM. Permite transformar archivos como PowerPoint y otros documentos en cursos interactivos compatibles con SCORM, incorporando un editor visual para personalizar el contenido antes de su publicación. Incluye gestión de suscripciones y acceso mediante un modelo de pago recurrente.",
+      "en": "An AI-powered SaaS platform for creating SCORM courses. It transforms PowerPoint files and other documents into interactive, SCORM-compatible courses, with a visual editor for customizing content before publication. The platform also includes subscription management and recurring payments."
+    },
+    "role": {
+      "es": "Desarrollador principal. Responsable del diseño de la arquitectura, desarrollo del frontend y backend, implementación del editor de cursos, sistema de autenticación y gestión de usuarios, panel de administración, integración de pagos y suscripciones con Stripe, despliegue y mantenimiento de la plataforma.",
+      "en": "Lead developer responsible for architecture design, frontend and backend development, the course editor, authentication and user management, admin dashboard, Stripe payments and subscriptions, deployment, and platform maintenance."
+    },
+    "tech": ["Next.js", "Django", "Tailwind CSS", "Stripe", "AI"]
+  }
+]
