@@ -3,12 +3,9 @@ function Nav({ language, content, onLanguageChange }) {
 
   return (
     <nav className="nav">
-      <ul className="nav__links">
+      <ul className="nav-links">
         <li>
           <a href="#inicio">{content.home}</a>
-        </li>
-        <li>
-          <a href="#sobre-mi">{content.about}</a>
         </li>
         <li>
           <a href="#proyectos">{content.projects}</a>

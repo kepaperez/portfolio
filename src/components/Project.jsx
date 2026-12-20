@@ -15,22 +15,22 @@ function Project({ title, href, image, alt, description, role, roleLabel, tech, 
         <img
           src={imageUrl}
           alt={alt}
-          className="project__image"
+          className="project-image"
           width="380"
           height="100"
           loading="lazy"
         />
       )}
-      <div className="project__content">
-        <h3 className="project__title">{title}</h3>
+      <div className="project-content">
+        <h3 className="project-title">{title}</h3>
         <a className="custom_link" target="_blank" rel="noopener noreferrer" href={href}>
           {visitLabel}: {title}
         </a>
-        <p className="project__description">{description}</p>
-        <p className="project__role">
+        <p className="project-description">{description}</p>
+        <p className="project-role">
           <strong>{roleLabel}</strong> {role}
         </p>
-        <ul className="project__tech">
+        <ul className="project-tech">
           {tech.map((item) => (
             <li key={item}>{item}</li>
           ))}

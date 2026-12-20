@@ -45,7 +45,6 @@ export default defineConfig({
               <h1><span>${escapeHtml(content.hero.name)}</span><span>${escapeHtml(content.hero.role)}</span></h1>
               <p>${escapeHtml(content.hero.tagline)}</p>
               <p>${escapeHtml(content.hero.description)}</p>
-              <section><h2>${escapeHtml(content.about.title)}</h2><p>${escapeHtml(content.about.description)}</p></section>
               <section><h2>${escapeHtml(content.projects)}</h2>${projectMarkup}</section>
             </main>`
 

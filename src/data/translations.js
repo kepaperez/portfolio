@@ -2,7 +2,6 @@ const translations = {
   es: {
     navigation: {
       home: 'Inicio',
-      about: 'Sobre mí',
       projects: 'Proyectos',
       languageLabel: 'Switch language to English',
     },
@@ -16,10 +15,6 @@ const translations = {
       and: 'y en proyectos personales.',
       imageAlt: 'Retrato de Kepa Pérez',
     },
-    about: {
-      title: 'Sobre mí',
-      description: 'Soy un desarrollador Full Stack especializado en React, React Native, Django y Next.js. Diseño y desarrollo productos web y móviles completos, desde la arquitectura técnica y el backend hasta las interfaces, los pagos y el despliegue.',
-    },
     projects: 'Proyectos',
     visitProject: 'Visitar',
     role: 'Rol:',
@@ -30,7 +25,6 @@ const translations = {
   en: {
     navigation: {
       home: 'Home',
-      about: 'About',
       projects: 'Projects',
       languageLabel: 'Cambiar idioma a español',
     },
@@ -43,10 +37,6 @@ const translations = {
       currentWork: 'I am currently continuing to develop my skills at',
       and: 'and through personal projects.',
       imageAlt: 'Portrait of Kepa Pérez',
-    },
-    about: {
-      title: 'About',
-      description: 'I am a Full Stack Software Engineer specializing in React, React Native, Django, and Next.js. I design and build complete web and mobile products, from technical architecture and backend systems to interfaces, payments, and deployment.',
     },
     projects: 'Projects',
     visitProject: 'Visit',

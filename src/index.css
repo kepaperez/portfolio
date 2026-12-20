@@ -52,7 +52,7 @@ html {
     filter: invert(1);
   }
 
-  .hero__image {
+  .hero-image {
     filter: grayscale(100%) brightness(1.1);
   }
 }

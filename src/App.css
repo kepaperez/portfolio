@@ -16,7 +16,7 @@
   gap: 2rem;
 }
 
-.nav__links {
+.nav-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -26,11 +26,11 @@
   letter-spacing: 0.08em;
 }
 
-.nav__links a {
+.nav-links a {
   position: relative;
 }
 
-.nav__links a::after {
+.nav-links a::after {
   content: '';
   position: absolute;
   left: 0;
@@ -43,7 +43,7 @@
   transition: transform 0.3s ease;
 }
 
-.nav__links a:hover::after {
+.nav-links a:hover::after {
   transform: scaleX(1);
 }
 
@@ -55,63 +55,52 @@
   min-height: 70vh;
 }
 
-.hero__content {
+.hero-content {
   max-width: 42rem;
 }
 
-.hero__title {
+.hero-title {
   font-size: clamp(2rem, 5vw, 3.5rem);
   line-height: 1.05;
   margin-bottom: 2rem;
   text-wrap: balance;
 }
 
-.hero__name,
-.hero__role {
+.hero-name,
+.hero-role {
   display: block;
 }
 
-.hero__role {
+.hero-role {
   font-size: 0.65em;
   margin-top: 0.35em;
 }
 
-.hero__tagline {
+.hero-tagline {
   font-size: 1.15rem;
   font-weight: 500;
   margin: -1rem 0 2rem;
 }
 
-.hero__description {
+.hero-description {
   font-size: 1.15rem;
   max-width: 60ch;
   margin-top: 1rem;
 }
 
-.hero__description:first-of-type {
+.hero-description:first-of-type {
   margin-top: 0;
 }
 
 #inicio,
-#sobre-mi,
 #proyectos {
   scroll-margin-top: 2rem;
 }
 
-.hero__image {
+.hero-image {
   width: 420px;
   object-fit: cover;
   filter: grayscale(100%);
-}
-
-.about {
-  max-width: 60ch;
-  margin: 6rem 0 1rem;
-}
-
-.about h2 {
-  margin-bottom: 1.25rem;
-  font-size: 2rem;
 }
 
 .projects {
@@ -133,31 +122,31 @@
   align-items: center;
 }
 
-.project__image {
+.project-image {
   width: 100%;
   height: 100px;
   object-fit: contain;
 }
 
-.project__title {
+.project-title {
   font-size: 2rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
 }
 
-.project__description,
-.project__role {
+.project-description,
+.project-role {
   margin-top: 1rem;
 }
 
-.project__tech {
+.project-tech {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 1.5rem;
 }
 
-.project__tech li {
+.project-tech li {
   border: 1px solid var(--color-border);
   padding: 0.45rem 0.9rem;
 
@@ -185,7 +174,7 @@
     align-items: flex-start;
   }
 
-  .hero__image {
+  .hero-image {
     width: 100%;
     max-width: 360px;
   }
@@ -197,22 +186,22 @@
     grid-template-columns: 1fr;
   }
 
-  .project__image {
+  .project-image {
     height: 300px;
   }
 }
 
 @media (max-width: 640px) {
-  .nav__links {
+  .nav-links {
     gap: 1rem;
     font-size: 0.8rem;
   }
 
-  .hero__title {
+  .hero-title {
     font-size: 2rem;
   }
 
-  .hero__description {
+  .hero-description {
     font-size: 1rem;
   }
 

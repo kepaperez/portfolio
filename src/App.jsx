@@ -63,14 +63,14 @@ function App() {
 
       <main>
         <section className="hero" id="inicio">
-          <div className="hero__content">
-            <h1 className="hero__title">
-              <span className="hero__name">{content.hero.name}</span>
-              <span className="hero__role">{content.hero.role}</span>
+          <div className="hero-content">
+            <h1 className="hero-title">
+              <span className="hero-name">{content.hero.name}</span>
+              <span className="hero-role">{content.hero.role}</span>
             </h1>
-            <p className="hero__tagline">{content.hero.tagline}</p>
-            <p className="hero__description">{content.hero.description}</p>
-            <p className="hero__description">
+            <p className="hero-tagline">{content.hero.tagline}</p>
+            <p className="hero-description">{content.hero.description}</p>
+            <p className="hero-description">
               {content.hero.currentWork}{' '}
               <a
                 className="custom_link"
@@ -85,17 +85,12 @@ function App() {
           </div>
 
           <img
-            className="hero__image"
+            className="hero-image"
             src={profileImg}
             alt={content.hero.imageAlt}
             width="420"
             height="443"
           />
-        </section>
-
-        <section className="about" id="sobre-mi">
-          <h2>{content.about.title}</h2>
-          <p>{content.about.description}</p>
         </section>
 
         <section className="projects" id="proyectos">
