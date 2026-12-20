@@ -26,9 +26,28 @@ function App() {
   useEffect(() => {
     document.documentElement.lang = language
     document.title = content.pageTitle
-    document
-      .querySelector('meta[name="description"]')
-      ?.setAttribute('content', content.pageDescription)
+
+    const absoluteBaseUrl = 'https://kepaperez.github.io/portfolio'
+    const esUrl = `${absoluteBaseUrl}/es`
+    const enUrl = `${absoluteBaseUrl}/en`
+    const currentUrl = language === 'en' ? enUrl : esUrl
+
+    const setMeta = (selector, attribute, value) => {
+      const element = document.querySelector(selector)
+      if (element) element.setAttribute(attribute, value)
+    }
+
+    setMeta('meta[name="description"]', 'content', content.pageDescription)
+    setMeta('meta[property="og:locale"]', 'content', language === 'en' ? 'en_US' : 'es_ES')
+    setMeta('meta[property="og:title"]', 'content', content.pageTitle)
+    setMeta('meta[property="og:description"]', 'content', content.pageDescription)
+    setMeta('meta[property="og:url"]', 'content', currentUrl)
+    setMeta('meta[name="twitter:title"]', 'content', content.pageTitle)
+    setMeta('meta[name="twitter:description"]', 'content', content.pageDescription)
+    setMeta('link[rel="canonical"]', 'href', currentUrl)
+    setMeta('link[hreflang="es"]', 'href', esUrl)
+    setMeta('link[hreflang="en"]', 'href', enUrl)
+    setMeta('link[hreflang="x-default"]', 'href', esUrl)
   }, [content.pageDescription, content.pageTitle, language])
 
   function changeLanguage(nextLanguage) {
@@ -45,7 +64,10 @@ function App() {
       <main>
         <section className="hero" id="inicio">
           <div className="hero__content">
-            <p className="hero__subtitle">{content.hero.subtitle}</p>
+            <h1 className="hero__title">
+              <span className="hero__name">{content.hero.name}</span>
+              <span className="hero__role">{content.hero.role}</span>
+            </h1>
             <p className="hero__tagline">{content.hero.tagline}</p>
             <p className="hero__description">{content.hero.description}</p>
             <p className="hero__description">
@@ -62,7 +84,18 @@ function App() {
             </p>
           </div>
 
-          <img className="hero__image" src={profileImg} alt={content.hero.imageAlt} />
+          <img
+            className="hero__image"
+            src={profileImg}
+            alt={content.hero.imageAlt}
+            width="420"
+            height="443"
+          />
+        </section>
+
+        <section className="about" id="sobre-mi">
+          <h2>{content.about.title}</h2>
+          <p>{content.about.description}</p>
         </section>
 
         <section className="projects" id="proyectos">
@@ -75,6 +108,7 @@ function App() {
               description={project.description[language]}
               role={project.role[language]}
               roleLabel={content.role}
+              visitLabel={content.visitProject}
             />
           ))}
         </section>

@@ -3,10 +3,12 @@ function Nav({ language, content, onLanguageChange }) {
 
   return (
     <nav className="nav">
-      <h1 className="logo">KEPA PÉREZ</h1>
       <ul className="nav__links">
         <li>
           <a href="#inicio">{content.home}</a>
+        </li>
+        <li>
+          <a href="#sobre-mi">{content.about}</a>
         </li>
         <li>
           <a href="#proyectos">{content.projects}</a>
@@ -17,7 +19,7 @@ function Nav({ language, content, onLanguageChange }) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            GitHub
+            GitHub profile
           </a>
         </li>
         <li>
@@ -26,7 +28,7 @@ function Nav({ language, content, onLanguageChange }) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            LinkedIn
+            LinkedIn profile
           </a>
         </li>
         <li>

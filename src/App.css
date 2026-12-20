@@ -16,13 +16,6 @@
   gap: 2rem;
 }
 
-.logo {
-  font-family: var(--font);
-  font-size: clamp(3rem, 15vw, 5rem);
-  line-height: 0.9;
-  font-weight: 700;
-}
-
 .nav__links {
   display: flex;
   flex-wrap: wrap;
@@ -66,11 +59,21 @@
   max-width: 42rem;
 }
 
-.hero__subtitle {
-  font-size: 2rem;
-  font-weight: 700;
+.hero__title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.05;
   margin-bottom: 2rem;
-  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.hero__name,
+.hero__role {
+  display: block;
+}
+
+.hero__role {
+  font-size: 0.65em;
+  margin-top: 0.35em;
 }
 
 .hero__tagline {
@@ -90,6 +93,7 @@
 }
 
 #inicio,
+#sobre-mi,
 #proyectos {
   scroll-margin-top: 2rem;
 }
@@ -100,8 +104,18 @@
   filter: grayscale(100%);
 }
 
+.about {
+  max-width: 60ch;
+  margin: 6rem 0 1rem;
+}
+
+.about h2 {
+  margin-bottom: 1.25rem;
+  font-size: 2rem;
+}
+
 .projects {
-  margin-top: 1rem;
+  margin-top: 6rem;
 }
 
 .projects h2 {
@@ -194,12 +208,8 @@
     font-size: 0.8rem;
   }
 
-  .logo {
-    font-size: clamp(3rem, 15vw, 5rem);
-  }
-
-  .hero__subtitle {
-    font-size: 1.4rem;
+  .hero__title {
+    font-size: 2rem;
   }
 
   .hero__description {
