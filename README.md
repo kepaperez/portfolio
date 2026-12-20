@@ -1,18 +1,93 @@
-# React + Vite
+# Kepa Pérez — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive personal portfolio for Kepa Pérez, showcasing projects and full-stack software development experience in Spanish and English.
 
-Currently, two official plugins are available:
+**Live site:** https://kepaperez.github.io/portfolio/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Spanish and English content with language switching
+- Responsive portfolio layout
+- Project showcase and professional profile
+- GitHub and LinkedIn contact links
+- GitHub Pages deployment
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Tech Stack
 
-Note: This will impact Vite dev & build performances.
+- React 19
+- Vite 8
+- JavaScript / JSX
+- CSS
+- ESLint
+- React Compiler
+- GitHub Actions
+- GitHub Pages
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js 22 or later
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/kepaperez/portfolio.git
+cd portfolio
+npm ci
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+Vite starts a local development server and enables hot module replacement.
+
+### Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Create a production build in `dist/` |
+| `npm run lint` | Run ESLint across the project |
+| `npm run preview` | Preview the production build locally |
+
+## Project Structure
+
+```text
+.github/workflows/  GitHub Actions deployment workflow
+public/             Static public assets
+src/
+├── assets/         Images and icons
+├── components/     Reusable React components
+├── data/           Projects and translations
+├── App.jsx         Application layout
+└── main.jsx        Application entry point
+```
+
+## CI/CD
+
+The repository uses GitHub Actions to build and deploy the portfolio to GitHub Pages.
+
+The workflow is defined in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) and runs automatically when changes are pushed to the `main` branch.
+
+### Deployment pipeline
+
+1. Checks out the repository.
+2. Uses Ubuntu and Node.js 22 with npm caching.
+3. Installs the exact dependency versions from `package-lock.json` with `npm ci`.
+4. Builds the production bundle with `npm run build`.
+5. Uploads the `dist/` directory as a GitHub Pages artifact.
+6. Deploys the artifact to the `github-pages` environment.
+
+The workflow grants only the permissions required for Pages deployment and prevents concurrent deployments. Vite is configured with `/portfolio/` as the base path and copies `index.html` to `404.html` during builds so SPA routes also work through GitHub Pages.
+
+## Author
+
+**Kepa Pérez**
+
+- GitHub: https://github.com/kepaperez
+- Portfolio: https://kepaperez.github.io/portfolio/
