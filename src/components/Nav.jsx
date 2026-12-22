@@ -16,7 +16,7 @@ function Nav({ language, content, onLanguageChange }) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            GitHub profile
+            GitHub
           </a>
         </li>
         <li>
@@ -25,9 +25,11 @@ function Nav({ language, content, onLanguageChange }) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            LinkedIn profile
+            {content.contact}
           </a>
         </li>
+
+
         <li>
           <a
             href={`${import.meta.env.BASE_URL}${otherLanguage}`}
@@ -42,8 +44,10 @@ function Nav({ language, content, onLanguageChange }) {
           </a>
         </li>
       </ul>
+
     </nav>
   )
 }
 
 export default Nav
+

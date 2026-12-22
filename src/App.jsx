@@ -28,9 +28,13 @@ function App() {
     document.title = content.pageTitle
 
     const absoluteBaseUrl = 'https://kepaperez.github.io/portfolio'
+    const rootUrl = `${absoluteBaseUrl}/`
     const esUrl = `${absoluteBaseUrl}/es`
     const enUrl = `${absoluteBaseUrl}/en`
-    const currentUrl = language === 'en' ? enUrl : esUrl
+    const isRootPath =
+      window.location.pathname.replace(/\/$/, '') ===
+      import.meta.env.BASE_URL.replace(/\/$/, '')
+    const currentUrl = isRootPath ? rootUrl : language === 'en' ? enUrl : esUrl
 
     const setMeta = (selector, attribute, value) => {
       const element = document.querySelector(selector)
@@ -47,7 +51,7 @@ function App() {
     setMeta('link[rel="canonical"]', 'href', currentUrl)
     setMeta('link[hreflang="es"]', 'href', esUrl)
     setMeta('link[hreflang="en"]', 'href', enUrl)
-    setMeta('link[hreflang="x-default"]', 'href', esUrl)
+    setMeta('link[hreflang="x-default"]', 'href', rootUrl)
   }, [content.pageDescription, content.pageTitle, language])
 
   function changeLanguage(nextLanguage) {
@@ -68,7 +72,6 @@ function App() {
               <span className="hero-name">{content.hero.name}</span>
               <span className="hero-role">{content.hero.role}</span>
             </h1>
-            <p className="hero-tagline">{content.hero.tagline}</p>
             <p className="hero-description">{content.hero.description}</p>
             <p className="hero-description">
               {content.hero.currentWork}{' '}
@@ -79,8 +82,7 @@ function App() {
                 href="https://www.weareclickers.com/"
               >
                 We Are Clickers
-              </a>{' '}
-              {content.hero.and}
+              </a>
             </p>
           </div>
 
@@ -99,6 +101,7 @@ function App() {
             <Project
               key={project.title}
               {...project}
+              tech={project.tech[language]}
               alt={project.alt[language]}
               description={project.description[language]}
               role={project.role[language]}

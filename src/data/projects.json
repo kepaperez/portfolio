@@ -15,7 +15,10 @@
       "es": "Desarrollador principal. Responsable del diseño de la arquitectura, desarrollo de la aplicación móvil, backend, integración de pagos, publicación en tiendas y mantenimiento del producto.",
       "en": "Lead developer responsible for architecture design, mobile app and backend development, payment integration, app store releases, and ongoing product maintenance."
     },
-    "tech": ["React Native", "Firebase", "Django", "Stripe"]
+    "tech": {
+      "es": ["React Native", "Firebase", "Django", "Stripe"],
+      "en": ["React Native", "Firebase", "Django", "Stripe"]
+    }
   },
   {
     "title": "Wisel",
@@ -30,9 +33,12 @@
       "en": "An AI-powered SaaS platform for creating SCORM courses. It transforms PowerPoint files and other documents into interactive, SCORM-compatible courses, with a visual editor for customizing content before publication. The platform also includes subscription management and recurring payments."
     },
     "role": {
-      "es": "Desarrollador principal. Responsable del diseño de la arquitectura, desarrollo del frontend y backend, implementación del editor de cursos, sistema de autenticación y gestión de usuarios, panel de administración, integración de pagos y suscripciones con Stripe, despliegue y mantenimiento de la plataforma.",
-      "en": "Lead developer responsible for architecture design, frontend and backend development, the course editor, authentication and user management, admin dashboard, Stripe payments and subscriptions, deployment, and platform maintenance."
+      "es": "Desarrollador principal. Diseñé la arquitectura y desarrollé el frontend y backend, incluyendo el editor de cursos, la autenticación, la gestión de usuarios, el panel de administración y las suscripciones con Stripe. También me encargo del despliegue y el mantenimiento.",
+      "en": "Lead developer. I designed the architecture and built the frontend and backend, including the course editor, authentication, user management, admin dashboard and Stripe subscriptions. I also handle deployment and maintenance."
     },
-    "tech": ["Next.js", "Django", "Tailwind CSS", "Stripe", "AI"]
+    "tech": {
+      "es": ["Next.js", "Django", "Tailwind CSS", "Stripe", "IA"],
+      "en": ["Next.js", "Django", "Tailwind CSS", "Stripe", "AI"]
+    }
   }
 ]
